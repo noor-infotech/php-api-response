@@ -1,0 +1,36 @@
+{
+    "authors": [
+        {
+            "email": "info@noorinfotech.co.in",
+            "homepage": "https://noorinfotech.co.in",
+            "name": "Noor Infotech & Software Solutions"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "NoorInfotech\\ApiResponse\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NoorInfotech\\ApiResponse\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "description": "A small, framework-free PHP library for consistent JSON API responses.",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "name": "noor-infotech/php-api-response",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "type": "library"
+}
